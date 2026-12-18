@@ -229,6 +229,7 @@ public class CinematicEngine {
         public int getCurrentTick() { return currentTick; }
         public int getDurationTicks() { return durationTicks; }
         public boolean isSkippable() { return skippable; }
+        public boolean isFinished() { return finished; }
     }
 
     private final LiarsBarPlugin plugin;
