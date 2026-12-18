@@ -1,0 +1,33 @@
+{
+  "credit": "Liar's Bar: Grand Table - 3D Tally Sheet Model",
+  "textures": {
+    "sheet": "liarsbar:item/tally_0",
+    "edge": "liarsbar:item/card_edge",
+    "particle": "liarsbar:item/tally_0"
+  },
+  "elements": [
+    {
+      "name": "parchment_sheet",
+      "from": [2, 1, 7.85],
+      "to": [14, 15, 8.15],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#sheet"},
+        "east": {"uv": [0, 0, 1, 16], "texture": "#edge"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#sheet"},
+        "west": {"uv": [0, 0, 1, 16], "texture": "#edge"},
+        "up": {"uv": [0, 0, 16, 1], "texture": "#edge"},
+        "down": {"uv": [0, 0, 16, 1], "texture": "#edge"}
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [0, 0, 0],
+      "scale": [1.0, 1.0, 1.0]
+    },
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  }
+}

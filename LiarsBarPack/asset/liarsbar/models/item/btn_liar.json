@@ -1,0 +1,28 @@
+{
+  "credit": "Liar's Bar: Grand Table - 3D Casino Action Button",
+  "textures": {
+    "face": "liarsbar:item/btn_liar",
+    "rim": "liarsbar:item/revolver_brass",
+    "particle": "liarsbar:item/btn_liar"
+  },
+  "elements": [
+    {
+      "name": "button_rim",
+      "from": [2, 3, 7.0],
+      "to": [14, 13, 8.4],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 12], "texture": "#rim"},
+        "east": {"uv": [0, 0, 2, 12], "texture": "#rim"},
+        "south": {"uv": [0, 0, 16, 12], "texture": "#face"},
+        "west": {"uv": [0, 0, 2, 12], "texture": "#rim"},
+        "up": {"uv": [0, 0, 16, 2], "texture": "#rim"},
+        "down": {"uv": [0, 0, 16, 2], "texture": "#rim"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {"scale": [0.5, 0.5, 0.5]},
+    "firstperson_righthand": {"rotation": [0, -15, 0], "translation": [1, 2, 0], "scale": [0.65, 0.65, 0.65]},
+    "gui": {"scale": [1.05, 1.05, 1.05]}
+  }
+}

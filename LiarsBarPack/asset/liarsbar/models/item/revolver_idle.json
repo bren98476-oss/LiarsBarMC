@@ -1,0 +1,114 @@
+{
+  "credit": "Liar's Bar: Grand Table - 3D Classic Revolver Idle (Blockbench 1.21.11)",
+  "texture_size": [32, 32],
+  "textures": {
+    "metal": "liarsbar:item/revolver_metal",
+    "wood": "liarsbar:item/revolver_wood",
+    "brass": "liarsbar:item/revolver_brass",
+    "particle": "liarsbar:item/revolver_metal"
+  },
+  "elements": [
+    {
+      "name": "grip",
+      "from": [7.1, 2.0, 10.2],
+      "to": [8.9, 6.8, 12.8],
+      "rotation": {"angle": -22.5, "axis": "x", "origin": [8, 6.5, 11.5]},
+      "faces": {
+        "north": {"uv": [0, 0, 6, 12], "texture": "#wood"},
+        "east": {"uv": [0, 0, 8, 12], "texture": "#wood"},
+        "south": {"uv": [0, 0, 6, 12], "texture": "#wood"},
+        "west": {"uv": [0, 0, 8, 12], "texture": "#wood"},
+        "up": {"uv": [0, 0, 6, 6], "texture": "#wood"},
+        "down": {"uv": [0, 0, 6, 6], "texture": "#brass"}
+      }
+    },
+    {
+      "name": "frame",
+      "from": [7.2, 6.2, 7.2],
+      "to": [8.8, 9.2, 12.0],
+      "faces": {
+        "north": {"uv": [0, 0, 4, 6], "texture": "#metal"},
+        "east": {"uv": [0, 0, 10, 6], "texture": "#metal"},
+        "south": {"uv": [0, 0, 4, 6], "texture": "#metal"},
+        "west": {"uv": [0, 0, 10, 6], "texture": "#metal"},
+        "up": {"uv": [0, 0, 4, 10], "texture": "#metal"},
+        "down": {"uv": [0, 0, 4, 10], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "cylinder_6chamber",
+      "from": [6.6, 6.6, 7.6],
+      "to": [9.4, 9.4, 10.6],
+      "faces": {
+        "north": {"uv": [0, 0, 8, 8], "texture": "#brass"},
+        "east": {"uv": [0, 0, 8, 8], "texture": "#metal"},
+        "south": {"uv": [0, 0, 8, 8], "texture": "#brass"},
+        "west": {"uv": [0, 0, 8, 8], "texture": "#metal"},
+        "up": {"uv": [0, 0, 8, 8], "texture": "#metal"},
+        "down": {"uv": [0, 0, 8, 8], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "barrel",
+      "from": [7.35, 7.5, 1.5],
+      "to": [8.65, 9.1, 7.6],
+      "faces": {
+        "north": {"uv": [8, 8, 12, 12], "texture": "#metal"},
+        "east": {"uv": [0, 0, 14, 4], "texture": "#metal"},
+        "south": {"uv": [0, 0, 4, 4], "texture": "#metal"},
+        "west": {"uv": [0, 0, 14, 4], "texture": "#metal"},
+        "up": {"uv": [0, 0, 4, 14], "texture": "#metal"},
+        "down": {"uv": [0, 0, 4, 14], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "front_sight",
+      "from": [7.75, 9.1, 1.8],
+      "to": [8.25, 9.75, 2.6],
+      "faces": {
+        "north": {"uv": [0, 0, 2, 2], "texture": "#brass"},
+        "east": {"uv": [0, 0, 2, 2], "texture": "#brass"},
+        "south": {"uv": [0, 0, 2, 2], "texture": "#brass"},
+        "west": {"uv": [0, 0, 2, 2], "texture": "#brass"},
+        "up": {"uv": [0, 0, 2, 2], "texture": "#brass"},
+        "down": {"uv": [0, 0, 2, 2], "texture": "#brass"}
+      }
+    },
+    {
+      "name": "hammer",
+      "from": [7.65, 9.0, 11.4],
+      "to": [8.35, 10.1, 12.4],
+      "rotation": {"angle": -22.5, "axis": "x", "origin": [8, 9.0, 11.8]},
+      "faces": {
+        "north": {"uv": [0, 0, 2, 3], "texture": "#brass"},
+        "east": {"uv": [0, 0, 3, 3], "texture": "#brass"},
+        "south": {"uv": [0, 0, 2, 3], "texture": "#brass"},
+        "west": {"uv": [0, 0, 3, 3], "texture": "#brass"},
+        "up": {"uv": [0, 0, 2, 3], "texture": "#brass"},
+        "down": {"uv": [0, 0, 2, 3], "texture": "#brass"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 2.0, 1.0],
+      "scale": [0.85, 0.85, 0.85]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 5, 0],
+      "translation": [1.0, 2.5, 0.0],
+      "scale": [0.9, 0.9, 0.9]
+    },
+    "gui": {
+      "rotation": [25, -45, 0],
+      "translation": [0.5, 0.5, 0],
+      "scale": [1.1, 1.1, 1.1]
+    },
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  }
+}

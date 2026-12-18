@@ -1,0 +1,70 @@
+{
+  "credit": "Liar's Bar: Grand Table - 3D Hanging Casino Bar Lamp",
+  "textures": {
+    "shade": "liarsbar:item/lamp_shade",
+    "brass": "liarsbar:item/revolver_brass",
+    "glow": "liarsbar:item/muzzle_flash",
+    "particle": "liarsbar:item/lamp_shade"
+  },
+  "elements": [
+    {
+      "name": "chain_rod",
+      "from": [7.5, 9.5, 7.5],
+      "to": [8.5, 16.0, 8.5],
+      "faces": {
+        "north": {"uv": [0, 0, 2, 14], "texture": "#brass"},
+        "east": {"uv": [0, 0, 2, 14], "texture": "#brass"},
+        "south": {"uv": [0, 0, 2, 14], "texture": "#brass"},
+        "west": {"uv": [0, 0, 2, 14], "texture": "#brass"}
+      }
+    },
+    {
+      "name": "lamp_cap",
+      "from": [5.5, 8.0, 5.5],
+      "to": [10.5, 9.5, 10.5],
+      "faces": {
+        "north": {"uv": [0, 0, 10, 3], "texture": "#brass"},
+        "east": {"uv": [0, 0, 10, 3], "texture": "#brass"},
+        "south": {"uv": [0, 0, 10, 3], "texture": "#brass"},
+        "west": {"uv": [0, 0, 10, 3], "texture": "#brass"},
+        "up": {"uv": [0, 0, 10, 10], "texture": "#brass"}
+      }
+    },
+    {
+      "name": "emerald_shade",
+      "from": [2.5, 4.5, 2.5],
+      "to": [13.5, 8.0, 13.5],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 8], "texture": "#shade"},
+        "east": {"uv": [0, 0, 16, 8], "texture": "#shade"},
+        "south": {"uv": [0, 0, 16, 8], "texture": "#shade"},
+        "west": {"uv": [0, 0, 16, 8], "texture": "#shade"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#shade"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#glow"}
+      }
+    },
+    {
+      "name": "warm_bulb",
+      "from": [6.8, 3.2, 6.8],
+      "to": [9.2, 5.0, 9.2],
+      "light_emission": 15,
+      "faces": {
+        "north": {"uv": [4, 4, 12, 12], "texture": "#glow"},
+        "east": {"uv": [4, 4, 12, 12], "texture": "#glow"},
+        "south": {"uv": [4, 4, 12, 12], "texture": "#glow"},
+        "west": {"uv": [4, 4, 12, 12], "texture": "#glow"},
+        "down": {"uv": [4, 4, 12, 12], "texture": "#glow"}
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [25, 45, 0],
+      "scale": [0.85, 0.85, 0.85]
+    },
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "scale": [1.35, 1.35, 1.35]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "credit": "Liar's Bar v2.1.0 - Independent Spinning Revolver Cylinder",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "metal": "liarsbar:item/revolver_metal",
+    "brass": "liarsbar:item/revolver_brass",
+    "particle": "liarsbar:item/revolver_metal"
+  },
+  "elements": [
+    {
+      "name": "cylinder_drum",
+      "from": [
+        6.5,
+        6.5,
+        7.5
+      ],
+      "to": [
+        9.5,
+        9.5,
+        10.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#brass"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#brass"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#metal"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#metal"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#metal"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#metal"
+        }
+      }
+    }
+  ],
+  "display": {
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

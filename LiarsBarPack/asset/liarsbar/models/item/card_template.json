@@ -1,0 +1,62 @@
+{
+  "credit": "Liar's Bar: Grand Table - 3D Card Base Model (Blockbench 1.21.11)",
+  "texture_size": [32, 32],
+  "textures": {
+    "front": "liarsbar:item/card_back",
+    "back": "liarsbar:item/card_back",
+    "edge": "liarsbar:item/card_edge",
+    "particle": "liarsbar:item/card_back"
+  },
+  "elements": [
+    {
+      "name": "card_body",
+      "from": [3, 1, 7.75],
+      "to": [13, 15, 8.25],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#back"},
+        "east": {"uv": [0, 0, 1, 16], "texture": "#edge"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#front"},
+        "west": {"uv": [0, 0, 1, 16], "texture": "#edge"},
+        "up": {"uv": [0, 0, 16, 1], "texture": "#edge"},
+        "down": {"uv": [0, 0, 16, 1], "texture": "#edge"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [15, 0, 0],
+      "translation": [0, 2.5, 1],
+      "scale": [0.55, 0.55, 0.55]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [15, 0, 0],
+      "translation": [0, 2.5, 1],
+      "scale": [0.55, 0.55, 0.55]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -12, 5],
+      "translation": [1.2, 2.5, 0],
+      "scale": [0.68, 0.68, 0.68]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 168, -5],
+      "translation": [1.2, 2.5, 0],
+      "scale": [0.68, 0.68, 0.68]
+    },
+    "ground": {
+      "rotation": [90, 0, 0],
+      "translation": [0, -2, 0],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "gui": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [1.05, 1.05, 1.05]
+    },
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [1.0, 1.0, 1.0]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "liarsbar:item/tally_template",
+  "textures": {
+    "sheet": "liarsbar:item/tally_3",
+    "particle": "liarsbar:item/tally_3"
+  }
+}

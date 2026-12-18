@@ -1,0 +1,9 @@
+{
+  "parent": "liarsbar:item/card_template",
+  "textures": {
+    "front": "liarsbar:item/card_ace",
+    "back": "liarsbar:item/card_back",
+    "edge": "liarsbar:item/card_edge",
+    "particle": "liarsbar:item/card_ace"
+  }
+}
