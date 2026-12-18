@@ -1,0 +1,27 @@
+name: LiarsBarMC
+version: '${version}'
+main: id.liarsbar.core.LiarsBarPlugin
+api-version: '1.21'
+authors:
+  - LiarsBarDev
+description: "Liar's Bar: Grand Table v2.1.0 - Minigame meja kartu 2-40 pemain dengan CinematicEngine, privasi kartu, keybind kustom, kompleks bar & aula pidato, dan pack 1.20.1-26.3"
+softdepend:
+  - voicechat
+  - ViaVersion
+
+commands:
+  liarsbar:
+    description: Perintah utama Liar's Bar Grand Table
+    usage: /liarsbar <join|leave|ready|spectate|stats|rules|keys|create|delete|buildarena|settable|setlobby|setpodium|setmaxplayers|setchambers|settimer|setmode|start|stop|kick|pidato|simulate|testfx|reload>
+    aliases:
+      - lb
+
+permissions:
+  liarsbar.play:
+    description: Mengizinkan pemain bergabung, mengatur kontrol, menonton, dan melihat statistik
+    default: true
+  liarsbar.admin:
+    description: Akses penuh administrasi arena, meja, pidato, simulasi balance, mode, dan tes sinematik
+    default: op
+    children:
+      liarsbar.play: true

@@ -1,0 +1,122 @@
+# ==============================================================================
+#  LIAR'S BAR: GRAND TABLE v2.1.0 — KONFIGURASI UTAMA (PURPUR 1.21.11)
+# ==============================================================================
+
+general:
+  default-arena: "grandtable"
+  min-players: 2
+  default-max-players: 32
+  hard-max-players: 40
+  default-chambers: 6
+  default-mode: "NORMAL"
+  auto-start-countdown-seconds: 20
+  auto-start-min-players: 4
+  ready-check-enabled: false
+  max-entities-per-arena: 260
+
+turn-timer:
+  dynamic-scaling: true
+  seconds-above-20-players: 12
+  seconds-15-to-20-players: 15
+  seconds-8-to-14-players: 20
+  seconds-under-8-players: 25
+  turbo-multiplier: 0.75
+  max-consecutive-afk: 2
+
+turbo-mode:
+  double-barrel-enabled: true
+  double-barrel-player-threshold: 16
+  extra-chamber-advance-above-20: false
+
+reconnect:
+  grace-period-seconds: 45
+  auto-throw-if-disconnected-turn: true
+
+chat-bubble:
+  enabled: true
+  duration-ticks: 80
+  max-length: 80
+  rate-limit-ms: 1800
+  view-range: 0.75
+
+roulette:
+  trigger-window-seconds: 8
+  trigger-timeout-action: "AUTO_FIRE"
+  hold-to-confirm-trigger: false
+
+balance:
+  target-match-minutes: 25
+  sudden-death-enabled: true
+  sudden-death-start-round: 12
+  auto-scale-large-tables: true
+  large-table-threshold: 12
+
+keybinds:
+  default-preset: "PEMULA"
+  debounce-ms: 180
+  quick-phrase-cooldown-ms: 2500
+  quick-phrases:
+    - "Aku jujur!"
+    - "Kamu bohong..."
+    - "Hmm... mencurigakan."
+    - "Percaya saja padaku!"
+    - "Ayo buka kartunya!"
+
+speech:
+  typewriter-chars-per-step: 2
+  typewriter-interval-ticks: 2
+  line-hold-ticks: 50
+  mute-audience-voice-during-speech: true
+  demo-player-count: 4
+  demo-step-timeout-seconds: 12
+
+cinematic:
+  intro-enabled: true
+  walk-intro-enabled: true
+  skip-all-cinematics: false
+  deal-batch-size: 6
+  reveal-flip-interval-ticks: 14
+  pov-camera-enabled: true
+  pov-max-players: 16
+  spawn-corpse-mannequin: true
+  winner-celebration-ticks: 140
+  # Bobot variasi sinematik eliminasi (set 0 untuk menonaktifkan variasi tertentu)
+  elimination-weights:
+    CLASSIC_BLAST: 25
+    SLOW_MOTION_BURST: 20
+    CHAIR_KNOCKBACK: 20
+    BLACKOUT_LIGHTS: 20
+    SOUL_ASCENSION: 15
+  # Bobot variasi sinematik kemenangan (set 0 untuk menonaktifkan variasi tertentu)
+  winner-weights:
+    CONFETTI_FIREWORKS: 25
+    GOLDEN_RAIN: 20
+    FLOATING_CROWN: 20
+    ORBIT_GOLD_TEXT: 20
+    LIAR_KING_THRONE: 15
+
+visual:
+  default-table-shape: "OVAL"
+  ambient-particles-enabled: true
+  ambient-interval-ticks: 15
+  high-player-optimization-threshold: 20
+  scoreboard-enabled: true
+  seat-holograms-enabled: true
+  private-table-cards-enabled: true
+  venue-build-blocks-per-tick: 450
+
+resource-pack:
+  auto-send-on-join: false
+  auto-send-on-arena-join: true
+  url: ""
+  sha1: ""
+  required: false
+  prompt-message: "<gold><bold>LIAR'S BAR: GRAND TABLE v2.1.0</bold></gold>\n<gray>Pasang Resource Pack resmi (1.20.1-26.3) untuk kartu 128px, revolver 3D, dekor bar noir, HUD, & suara!"
+
+voice-chat:
+  enabled: true
+  alive-mode: "PROXIMITY"
+  alive-group-prefix: "Liar's Bar Alive - "
+  isolate-spectators: true
+  spectator-group-name: "Liar's Bar Spectators"
+  mute-eliminated-proximity: true

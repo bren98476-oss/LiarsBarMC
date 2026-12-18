@@ -1,0 +1,18 @@
+# ==============================================================================
+#  NASKAH PIDATO PEMBUKAAN AULA LIAR'S BAR (speech.yml)
+#  Owner/Admin bebas mengedit isi pidato. Mendukung MiniMessage & placeholder
+#  tombol kustom per pemain: <key_select>, <key_throw>, <key_call>, <key_trigger>
+# ==============================================================================
+
+title: "<gradient:#f5af19:#f12711><bold>AULA PEMBUKAAN LIAR'S BAR</bold></gradient>"
+auto-start-demo-after-speech: true
+
+lines:
+  - "<gold>Selamat malam para tamu terhormat! Selamat datang di <bold>Liar's Bar: Grand Table</bold>."
+  - "<gray>Di meja ini, kejujuran adalah senjata... dan <red><bold>kebohongan</bold></red> adalah seni bertahan hidup."
+  - "<yellow>ATURAN 1:</yellow> Setiap ronde ada Kartu Target (<gold>KING</gold>, <light_purple>QUEEN</light_purple>, atau <red>AS</red>). <aqua>JOKER</aqua> adalah wildcard!"
+  - "<yellow>ATURAN 2:</yellow> Saat giliranmu, pilih 1-3 kartu dengan <aqua><key_select></aqua> lalu lempar dengan <green><key_throw></green>."
+  - "<yellow>ATURAN 3:</yellow> Curiga lawanmu menggertak? Tekan <red><key_call></red> untuk membuka kartunya!"
+  - "<yellow>ATURAN 4:</yellow> Yang salah mengangkat revolver dan menekan <red><bold><key_trigger></bold></red> untuk menarik pelatuk!"
+  - "<dark_red><bold>PERINGATAN ANTI-CURANG:</bold></dark_red> <gray>Pemain gugur tidak boleh membocorkan info lewat chat maupun voice. Bermainlah sportif!"
+  - "<gold><bold>Sekarang mari kita saksikan SIMULASI CARA BERMAIN secara langsung di meja demo!</bold></gold>"
