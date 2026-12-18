@@ -15,7 +15,9 @@ repositories {
 }
 
 dependencies {
-    compileOnly("org.purpurmc.purpur:purpur-api:1.21.11-R0.1-SNAPSHOT")
+    val purpurApi = "org.purpurmc.purpur:purpur-api:1.21.11-R0.1-SNAPSHOT"
+    compileOnly(purpurApi)
+    testImplementation(purpurApi)
 
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
     testImplementation("org.junit.jupiter:junit-jupiter")
