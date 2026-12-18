@@ -1,0 +1,113 @@
+{
+  "card_deal": {
+    "subtitle": "Kartu dibagikan",
+    "sounds": [
+      {
+        "name": "minecraft:item.book.page_turn",
+        "type": "event",
+        "volume": 0.9,
+        "pitch": 1.15
+      }
+    ]
+  },
+  "card_throw": {
+    "subtitle": "Kartu dilempar ke meja",
+    "sounds": [
+      {
+        "name": "minecraft:item.book.page_turn",
+        "type": "event",
+        "volume": 1.0,
+        "pitch": 0.85
+      }
+    ]
+  },
+  "card_flip": {
+    "subtitle": "Kartu dibuka",
+    "sounds": [
+      {
+        "name": "minecraft:item.book.page_turn",
+        "type": "event",
+        "volume": 1.0,
+        "pitch": 1.35
+      }
+    ]
+  },
+  "call_liar_dramatic": {
+    "subtitle": "Tuduhan Bohong!",
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.resonate",
+        "type": "event",
+        "volume": 1.1,
+        "pitch": 0.75
+      }
+    ]
+  },
+  "revolver_spin": {
+    "subtitle": "Silinder revolver berputar",
+    "sounds": [
+      {
+        "name": "minecraft:block.lever.click",
+        "type": "event",
+        "volume": 0.9,
+        "pitch": 1.5
+      }
+    ]
+  },
+  "heartbeat": {
+    "subtitle": "Detak jantung menegang",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.heartbeat",
+        "type": "event",
+        "volume": 1.1,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "revolver_click": {
+    "subtitle": "Pelatuk kosong (Selamat!)",
+    "sounds": [
+      {
+        "name": "minecraft:block.dispenser.fail",
+        "type": "event",
+        "volume": 1.2,
+        "pitch": 1.4
+      }
+    ]
+  },
+  "revolver_bang": {
+    "subtitle": "Tembakan revolver meledak!",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event",
+        "volume": 1.4,
+        "pitch": 1.25,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bar_ambience": {
+    "subtitle": "Atmosfer ruang Liar's Bar",
+    "sounds": [
+      {
+        "name": "minecraft:ambient.crimson_forest.loop",
+        "type": "event",
+        "volume": 0.65,
+        "pitch": 0.85
+      }
+    ]
+  },
+  "victory_fanfare": {
+    "subtitle": "Selebrasi Juara Liar's Bar",
+    "sounds": [
+      {
+        "name": "minecraft:ui.toast.challenge_complete",
+        "type": "event",
+        "volume": 1.2,
+        "pitch": 1.0
+      }
+    ]
+  }
+}
