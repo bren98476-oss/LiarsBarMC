@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/book"
+    },
+    "entries": [
+      {
+        "threshold": 1010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_0"
+        }
+      },
+      {
+        "threshold": 1011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_1"
+        }
+      },
+      {
+        "threshold": 1012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_2"
+        }
+      },
+      {
+        "threshold": 1013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_3"
+        }
+      },
+      {
+        "threshold": 1014.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_4"
+        }
+      },
+      {
+        "threshold": 1015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_5"
+        }
+      },
+      {
+        "threshold": 1016.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/tally_6"
+        }
+      }
+    ]
+  }
+}

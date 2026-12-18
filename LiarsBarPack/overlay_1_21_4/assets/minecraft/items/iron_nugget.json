@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 1006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/revolver_idle"
+        }
+      },
+      {
+        "threshold": 1007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/revolver_fire"
+        }
+      },
+      {
+        "threshold": 1008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/revolver_body"
+        }
+      },
+      {
+        "threshold": 1009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/revolver_cylinder"
+        }
+      },
+      {
+        "threshold": 1022.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/revolver_bullet"
+        }
+      },
+      {
+        "threshold": 1040.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/crown_gold"
+        }
+      }
+    ]
+  }
+}

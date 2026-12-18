@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/lime_dye"
+    },
+    "entries": [
+      {
+        "threshold": 1020.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/btn_play"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/glass_bottle"
+    },
+    "entries": [
+      {
+        "threshold": 1030.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "liarsbar:item/table_prop_glass"
+        }
+      }
+    ]
+  }
+}
