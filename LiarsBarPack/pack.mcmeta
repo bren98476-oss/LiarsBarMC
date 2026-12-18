@@ -1,0 +1,53 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": [
+      15,
+      64
+    ],
+    "min_format": [
+      15,
+      0
+    ],
+    "max_format": [
+      97,
+      1
+    ],
+    "description": [
+      {
+        "text": "♠ Liar's Bar: Grand Table v2.1.0 ",
+        "color": "gold",
+        "bold": true
+      },
+      {
+        "text": "(1.20.1 - 26.3)\n",
+        "color": "dark_gray",
+        "bold": false
+      },
+      {
+        "text": "Bar Noir 128px • 3D Cards, Revolver, Venue & HUD",
+        "color": "gray",
+        "bold": false
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_1_21_4",
+        "formats": [
+          46,
+          97
+        ],
+        "min_format": [
+          46,
+          0
+        ],
+        "max_format": [
+          97,
+          1
+        ]
+      }
+    ]
+  }
+}
