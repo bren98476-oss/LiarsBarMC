@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/iron_nugget"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1006
+      },
+      "model": "liarsbar:item/revolver_idle"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1007
+      },
+      "model": "liarsbar:item/revolver_fire"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1008
+      },
+      "model": "liarsbar:item/revolver_body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1009
+      },
+      "model": "liarsbar:item/revolver_cylinder"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1022
+      },
+      "model": "liarsbar:item/revolver_bullet"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1040
+      },
+      "model": "liarsbar:item/crown_gold"
+    }
+  ]
+}
